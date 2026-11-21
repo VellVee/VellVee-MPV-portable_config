@@ -20,7 +20,7 @@ Includes automated profile switching, a mixed-DPI Wayland multi-monitor window m
   - **Auto Hardware Detection**: Detects device type (desktop PC vs. laptop) based on battery presence.
   - **`[Laptop]`**: Battery-conscious profile for laptops with Intel Iris Xe graphics.
   - **`[SDR-Upscale]`**: Enhances sub-4K SDR live-action content using `SSimSuperRes.glsl` and `CfL_Prediction.glsl`.
-  - **`[4KHDR]`**: High-accuracy settings for 4K OLED panels.
+  - **`[HDR]`**: High-accuracy HDR tone-mapping and OLED contrast settings for PQ/HLG content.
   - **`[Anime-GENERAL]`**: Computationally heavy anime upscaling utilizing `ArtCNN_C4F32.glsl` alongside `CfL_Prediction.glsl`.
   - **`[AnimeLanguageSwitch]`**: Automatically prioritizes Japanese/Korean/Chinese audio.
   - **`[Linux]` & `[Windows]`**: OS-specific hardware settings.
@@ -30,9 +30,11 @@ Includes automated profile switching, a mixed-DPI Wayland multi-monitor window m
 
 | Key | Action |
 | :--- | :--- |
-| `Right` / `Left` | Seek 2 seconds forward / backward (frame-perfect) |
+| `Right` / `Left` | Seek 1.5 seconds forward / backward (frame-perfect) |
 | `Up` / `Down` | Volume +2% / -2% |
 | `Wheel Up` / `Wheel Down` | Volume +2% / -2% |
+| `Right Click` | Play / Pause |
+| `Shift + Right Click` | Open mpv context menu |
 | `g` | Toggle all GLSL shaders & error-diffusion dithering on/off |
 | `h` | Open Memo playback history menu |
 | `b` | Toggle debanding |
@@ -61,7 +63,6 @@ Scripts are provided in this repository but updated only occasionally. Sources a
 | :--- | :--- | :--- | :--- |
 | **uosc** | Modern, feature-rich minimal OSD/UI for mpv | GPL-3.0 | [tomasklaen/uosc](https://github.com/tomasklaen/uosc) |
 | **memo** | Recent files and playback history manager | GPL-3.0 | [po5/memo](https://github.com/po5/memo) |
-| **autoload** | Automatically loads playlist entries from directory | LGPL-2.1+ | [mpv-player/mpv (autoload.lua)](https://github.com/mpv-player/mpv/blob/master/TOOLS/lua/autoload.lua) |
 | **auto-save-state** | Periodically saves watch progress | GPL-3.0 | [Argon-/mpv-config](https://github.com/Argon-/mpv-config/blob/master/scripts/auto-save-state.lua) |
 | **fuzzydir** | Fuzzy directory matching for external audio/subtitles | MIT | [sibwaf/mpv-scripts](https://github.com/sibwaf/mpv-scripts/blob/master/fuzzydir.lua) |
 | **persist-properties** | Persists selected properties across restarts | MIT | [d87/mpv-persist-properties](https://github.com/d87/mpv-persist-properties) |
