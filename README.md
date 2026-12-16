@@ -35,6 +35,7 @@ Includes automated profile switching, a mixed-DPI Wayland multi-monitor window m
 | `Wheel Up` / `Wheel Down` | Volume +2% / -2% |
 | `Right Click` | Play / Pause |
 | `Shift + Right Click` | Open mpv context menu |
+| `Mouse Back / Forward` | Previous / next file in playlist or directory (`uosc`) |
 | `g` | Toggle all GLSL shaders & error-diffusion dithering on/off |
 | `h` | Open Memo playback history menu |
 | `b` | Toggle debanding |
